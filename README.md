@@ -1,25 +1,27 @@
 # Daniel Weber
 
-Process engineer building **sim-first factory AMR fleet authority** — prove the plant in software before it touches the floor.
+How I work on systems that have to be trustworthy.
 
-## Focus
+## Principles
 
-**[factory-amr-routing](https://github.com/D4N1E1W/factory-amr-routing)** — production fleet authority + high-fidelity sim/viz for SEW-EURODRIVE AMRs moving PCB magazines from SMT end-of-line (ASYS VEGO GenS AMS) to a palletizer.
+1. **Sim-first proving before shipping**  
+   Model the world honestly, break it under controlled stress, and keep the same authority path for proof and production. Unproven behavior does not ship.
 
-| What reviewers should see | How it is enforced |
-|---------------------------|--------------------|
-| Shared sim ↔ live authority | One Rust `fleet-core` world-state (invariant **I5**) |
-| Honest fault handling | Every breach tagged **SOFTWARE** vs **PHYSICAL/HARDWARE** |
-| Adoption-ready handoff | **Zero-objection** — flaggable issues are bugs; no known open objections |
-| CI as plant gate | Property gates, chaos, overnight, soak before plant claims |
+2. **Software vs physical fault classification**  
+   Every fault is tagged one or the other. Software faults get a fix, re-proof, and multi-party sign-off. Physical/hardware faults are not “unlikely” leftovers — the bar is **zero recurrence**.
 
-Cold-eval path in the repo README: readiness matrix → architecture → zero-objection audit → quick start + proof bins.
+3. **Zero-objection**  
+   Anything a senior reviewer or external AI could flag (code, docs, sim, architecture, process) is a bug. Track it, close it, or waive it in writing. Handoff with known open objections is not done.
 
-## Contribution stance
+4. **Metrics from a single source of truth**  
+   Numbers that matter (geometry, thresholds, capacities) live in one authoritative place. Docs and claims must follow that source; CI should catch stale or hand-typed drift.
 
-- Prefer proof over presentation theater; sim/UI motion **is** the plant.
-- Behavior changes ship matching docs in the same PR.
-- Parallel work is welcome when files do not fight — sequence or flag when they do.
+5. **Build robust systems from the ground up**  
+   Prefer clear invariants, fail-closed paths, and deletable complexity over feature accretion. Parallel work is fine when it does not fight the same seams — sequence or flag when it would.
+
+## Example
+
+[factory-amr-routing](https://github.com/D4N1E1W/factory-amr-routing) is one place these principles show up in practice (fleet authority + sim for magazine routing). It is an application of the approach, not the definition of it.
 
 ## Contact
 
