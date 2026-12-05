@@ -4,7 +4,7 @@ I build and maintain the integrations and automations that keep complex operatio
 
 ## Internal systems for a production company
 
-Built and maintained the internal systems and automations for a production company with a large social presence. Ran automation across the content side and the product development and fulfillment side: editor handoff and review pipelines, publish workflows, inventory and logistics handoffs, and customer service routing that handled routine cases automatically and escalated the rest to people. Across that business, I was the person creating the integrations that connected tools and kept work flowing without constant manual babysitting.
+Built and maintained the internal systems and automations for a production company with a large social presence. Owned coordinating trademark filings and getting products through importation, and ran automation across the content side and the product development and fulfillment side: editor handoff and review pipelines, publish workflows, inventory and logistics handoffs, and customer service routing that handled routine cases automatically and escalated the rest to people. Across that business, I was the person creating the integrations that connected tools and kept work flowing without constant manual babysitting.
 
 ## Field systems integration
 
