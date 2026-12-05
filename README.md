@@ -1,22 +1,18 @@
 # Daniel Weber
 
-I build the systems that remove friction between people, tools, and physical work. Most of what I ship starts as a bottleneck someone is living with every day.
+I build and maintain the integrations and automations that keep complex operations moving. Most of what I ship starts as a bottleneck someone lives with every day.
 
-## Content ops at scale
+## Internal systems for a production company
 
-Built and maintained the automation behind a multi-million-follower YouTube channel across platforms: file organization, upload pipeline, editor handoff, and automated back-and-forth review. Wired ClickUp, Frame.io, and cloud services so production kept moving without manual babysitting.
+Built and maintained the internal systems and automations for a production company with a large social presence. Ran automation across the content side and the product development and fulfillment side: editor handoff and review pipelines, publish workflows, inventory and logistics handoffs, and customer service routing that handled routine cases automatically and escalated the rest to people. Across that business, I was the person creating the integrations that connected tools and kept work flowing without constant manual babysitting.
 
-## Product business, end to end
+## Field systems integration
 
-Built and sold my own products. Trademarked brands, ran overseas import logistics, chose fulfillment centers, listed on Amazon and Shopify, connected financial institutions, and automated most customer service with chatbots on the website, Instagram, and Facebook. Kept human CS for the cases that needed it. Handled production-side prep (scripts, inventory, purchasing) and got products into Walmart and Target.
-
-## Field builds that have to work
-
-Before AI tools, I built a self-sustaining production van from scratch: pressurized water tank, solar system, Starlink, interior mood lights, perimeter lighting (front / back / side selectable), full wiring, and inverter sizing. Built a towable pressure-washing setup powered by that solar system and ran it through rural Puerto Rico trails.
+Built a self-contained field production van (power, water, networking, lighting, and inverter sizing) and a solar-powered towable pressure-washing rig, then operated both in rural Puerto Rico. Concrete proof of systems integration under real constraints: limited power, remote connectivity, and equipment that has to keep working without a shop to fall back on.
 
 ## Now
 
-Same integration and bottleneck-solving skills, plus AI. Goal: eliminate bottlenecks with clearer UIs, better traffic flow, and technician communication that states what is needed and what is blocking the work.
+Same integration and bottleneck-solving skills, plus AI. Focus: eliminate bottlenecks with clearer UIs, better traffic flow, and technician communication that states what is needed and what is blocking the work.
 
 One place this shows up: [factory-amr-routing](https://github.com/D4N1E1W/factory-amr-routing) (fleet authority and sim for magazine routing). An application of the approach, not the definition of it.
 
