@@ -16,7 +16,7 @@ Same integration and bottleneck-solving skills, plus AI. Focus: eliminate bottle
 
 ## How I work
 
-Adopt the Elon algorithm: question the requirements first, then build. Zero shortcuts, and zero unnecessary extras.
+Adopt the Elon algorithm: question the requirements first, then build. Zero shortcuts, and zero unnecessary extras. Failure is an absolute no-go, so the only acceptable bar is designing systems that nearly cannot fail.
 
 ## Contact
 
