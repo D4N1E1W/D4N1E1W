@@ -14,8 +14,6 @@ Built a self-contained field production van (power, water, networking, lighting,
 
 Same integration and bottleneck-solving skills, plus AI. Focus: eliminate bottlenecks with clearer UIs, better traffic flow, and technician communication that states what is needed and what is blocking the work.
 
-One place this shows up: [factory-amr-routing](https://github.com/D4N1E1W/factory-amr-routing) (fleet authority and sim for magazine routing). An application of the approach, not the definition of it.
-
 ## How I work
 
 Adopt the Elon algorithm: question the requirements first, then build. Zero shortcuts, and zero unnecessary extras.
